@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>APOLLO -REGISTER</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #121212;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+
+    .login-box {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 40px;
+      border-radius: 10px;
+      width: 320px;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+    }
+
+    .login-box h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #1be726;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .login-box label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #1be726;
+    }
+
+    .login-box select,
+    .login-box input[type="tel"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      outline: none;
+      box-sizing: border-box;
+    }
+
+    .login-box input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background-color: #1be726;
+      color: black;
+      font-weight: bold;
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+
+    .login-box input[type="submit"]:hover {
+      background-color: rgb(29, 181, 29);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-box">
+    <h1>REGISTER</h1>
+    <form action="OTP.html" method="get" id="registerForm">
+
+      <label for="countryCode">Country Code</label>
+      <select id="countryCode" name="countryCode" required>
+        <option value="+91">🇮🇳 +91 (India)</option>
+        <option value="+1">🇺🇸 +1 (USA)</option>
+        <option value="+44">🇬🇧 +44 (UK)</option>
+        <option value="+61">🇦🇺 +61 (Australia)</option>
+        
+      </select>
+
+      <label for="phone">Enter Mobile Number</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="Enter your mobile number"
+        required
+        maxlength="10"
+        pattern="[0-9]{10}"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+      >
+
+      <input type="submit" value="GET OTP">
+    </form>
+  </div>
+
+</body>
+</html>
